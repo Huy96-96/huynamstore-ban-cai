@@ -1,11 +1,11 @@
 {
-  "version": "7.1.0",
-  "notes": "- Phần mềm tự cập nhật: có bản mới thì tải ngầm rồi báo ở góc dưới bên phải, bấm Khởi động lại là xong.",
-  "pub_date": "2026-12-31T01:33:01.326Z",
+  "version": "7.1.1",
+  "notes": "- Sửa lỗi vuốt touchpad làm cả giao diện bị kéo xuống rồi nảy lại.",
+  "pub_date": "2026-12-31T02:01:05.773Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSy90OGxhMkpGY1Q4QXdrVEpJUHVBVm1maWY2ZXQ4bjRYenlzYmRNL1ZsbEpJNDFzU3l1Z1dIUWlNSGRhSy82a3FtRVViRHVFejdUSHV4ZkNKbHVIZEFaa2xvcDZCeEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgwNzgxCWZpbGU6UXXhuqNuIEzDvSBLaG8gQXBwbGVfNy4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjcuMS4wCjB5TnBURzhPaGVGTHZpUjNSOWNlUUFkU2R5ZW5oWHRYM01wWk9Gb3pBZDM4MjdNNkRLWjdUUHlvVFlmU0dicGhURHUwQmVHREcrTjFzSWxIUnNmZEFBPT0K",
-      "url": "https://github.com/Huy96-96/huynamstore-ban-cai/releases/download/v7.1.0/QuanLyKhoApple-Setup-7.1.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSy90OGxhMkpGY1gxZEI0NE0wZGtCN1R4ZTBmaEZXazU1NXl5WmQ5YUczWEJicVk4WTZROVdicmM0b0ZIbloyb2dJcm1TSTA0MzNKWmxqaHZUYzgwaUxhMmFhQUpFV1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgyNDY1CWZpbGU6UXXhuqNuIEzDvSBLaG8gQXBwbGVfNy4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjcuMS4xCmE1Zm1MMjRObkd3LzFJUHZyTDBvd2ZKNGtxWTQ4bzNzNVdhcDU4TW5PemRCQU1JYW1Dc0FScnZUSmhqaWJnT1F0TWtaa25CS1YzWGg3eXVDY2hVa0RnPT0K",
+      "url": "https://github.com/Huy96-96/huynamstore-ban-cai/releases/download/v7.1.1/QuanLyKhoApple-Setup-7.1.1.exe"
     }
   }
 }

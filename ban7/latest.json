@@ -1,11 +1,11 @@
 {
-  "version": "7.2.0",
-  "notes": "- Đăng Facebook nhanh hơn: bấm Copy & Mở Facebook (hoặc Chỉ copy) là bài viết đã được chép. Bấm Ctrl+V dán bài, rồi bấm Ctrl+V lần nữa là dán luôn đủ ảnh. Không cần mở thư mục chép ảnh nữa.\n- Thêm nút Chép ảnh cạnh nút Mở thư mục, dùng khi muốn chép lại ảnh.",
-  "pub_date": "2027-01-01T00:48:52.960Z",
+  "version": "7.3.1",
+  "notes": "- Sửa lỗi bấm Xem trước báo cáo (doanh thu & lợi nhuận, tồn kho, nhập kho) bị báo chặn pop-up. Giờ bản xem trước mở ngay trong phần mềm, có nút In A4 và Đóng.\n- Sửa lỗi ô Tồn kho ở Tổng Quan hiện sai số máy (ví dụ chỉ 1 máy) dù tổng giá trị vẫn đúng. Giờ hiện đúng tổng số máy, gồm cả máy cũ đang giữ. Các ô số khác ở Tổng Quan cũng không còn bị kẹt số cũ.\n- Nút In A4 của báo cáo mở thẳng hộp thoại in của Windows. Khi không in được, phần mềm hiện bản xem trước để bấm In lại, không còn báo chặn pop-up (áp dụng cho hoá đơn, phiếu sửa chữa, phiếu thu máy, sổ thu mua và tem).",
+  "pub_date": "2027-01-01T01:44:12.950Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSy90OGxhMkpGY1JVU21NWnZPS2FmZytEaWVKcWNTRm5CUHpCQmhYWDJqdDBJRXNua2U3WGNvekQ3eFBFenBjU0xHbmpwcmlTaHZpbGszeEc3eTRXdkFMeEk4ODJhb1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY0NTI2CWZpbGU6UXXhuqNuIEzDvSBLaG8gQXBwbGVfNy4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjcuMi4wCktWTkJ5K1BrTzg4Snk3aWw0SE5vZHQrVEd1dmt0cFNjQUQyWUp1QitFYVU1MTZuVno3OUNjV2l0aVl3SlI0Y092TjNpU2NCNjZoWEszY2N6eU92cEJBPT0K",
-      "url": "https://github.com/Huy96-96/huynamstore-ban-cai/releases/download/v7.2.0/QuanLyKhoApple-Setup-7.2.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSy90OGxhMkpGY1RSRm13OWZQZm9oUGJQTm9UaC91eVRET0NuUmo5TmttWlVtNkQ0M3VncCtSN0JaRzVoamJjOGxKdFg5TGFPTmVYbXl5a0xGVXJQMmgwZXc0d2VYQ3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY3ODE3CWZpbGU6UXXhuqNuIEzDvSBLaG8gQXBwbGVfNy4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjcuMy4xClZ2eFJHeFpjMDdSODBIbUI4ZkNGR3F1eTVoTWFlL3RrM0dxSHM2M1l3QUN3L2hkSXVQckZNaWplWHRoN201YXh0VFd2Q3FYQU1mWEFOS0czWW9vc0RBPT0K",
+      "url": "https://github.com/Huy96-96/huynamstore-ban-cai/releases/download/v7.3.1/QuanLyKhoApple-Setup-7.3.1.exe"
     }
   }
 }
